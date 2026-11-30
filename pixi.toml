@@ -3,10 +3,11 @@ authors = ["Hameer Abbasi <2190658+hameerabbasi@users.noreply.github.com>"]
 channels = ["conda-forge"]
 name = "pixi-pytorch-dev"
 platforms = [
-    { platform = "linux-64", cuda = "13.0", glibc = "2.28", linux = "5.17" },
-    { platform = "osx-arm64", macos = "15.0" },
+    { subdir = "linux-64", cuda = "13.0", glibc = "2.28", linux = "5.17" },
+    { subdir = "osx-arm64", macos = "26.0" },
 ]
 version = "0.1.0"
+requires-pixi = ">=0.85.0"
 
 [feature.core.tasks]
 build-core = { cmd = "./pixi-launch.sh ./pytorch-build.sh", cwd = "." }
